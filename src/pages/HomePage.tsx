@@ -8,7 +8,7 @@ import { Skeleton } from '@/components/ui/skeleton'
 
 export default function HomePage() {
   const [adminProfile, setAdminProfile] = useState<any>(null)
-  const { articles: pinnedArticles, loading: pinnedLoading } = useArticles({ pinned: true, limit: 3 })
+  const { articles: pinnedArticles } = useArticles({ pinned: true, limit: 3 })
   const { articles: recentArticles, loading: recentLoading } = useArticles({ limit: 6 })
 
   useEffect(() => {

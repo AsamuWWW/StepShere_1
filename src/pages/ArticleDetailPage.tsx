@@ -23,15 +23,18 @@ export default function ArticleDetailPage() {
 
   useEffect(() => {
     if (slug && article) {
-      supabase.from('reading_logs').insert({
-        article_id: article.id,
-        user_id: user?.id || null,
-      }).then(async () => {
-        await supabase
-          .from('articles')
-          .update({ view_count: (article.view_count || 0) + 1 })
-          .eq('id', article.id)
-      }).catch(() => {})
+      void (async () => {
+        try {
+          await supabase.from('reading_logs').insert({
+            article_id: article.id,
+            user_id: user?.id || null,
+          })
+          await supabase
+            .from('articles')
+            .update({ view_count: (article.view_count || 0) + 1 })
+            .eq('id', article.id)
+        } catch {}
+      })()
     }
   }, [slug, article?.id])
 

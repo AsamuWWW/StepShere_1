@@ -12,7 +12,7 @@ import MDEditor from '@uiw/react-md-editor'
 
 export default function EditPage() {
   const { id } = useParams<{ id: string }>()
-  const { user, profile } = useAuth()
+  const { profile } = useAuth()
   const navigate = useNavigate()
   const [title, setTitle] = useState('')
   const [content, setContent] = useState('')

@@ -1,6 +1,6 @@
 import { Link, useLocation } from 'react-router-dom'
 import { cn } from '@/lib/utils'
-import { LayoutDashboard, PenLine, FileText, Inbox } from 'lucide-react'
+import { LayoutDashboard, PenLine, Inbox } from 'lucide-react'
 
 const sidebarItems = [
   { label: '概览', path: '/dashboard', icon: LayoutDashboard },
