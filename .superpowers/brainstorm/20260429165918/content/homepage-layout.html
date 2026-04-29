@@ -1,0 +1,107 @@
+<h2>StepSphere 首页布局方案</h2>
+<p class="subtitle">以你个人品牌为主，选择一个最喜欢的首页布局风格</p>
+
+<div class="cards">
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">方案 A：个人名片式</div>
+        <div class="mockup-body">
+          <div style="background:#1a1a2e; padding:40px 20px; text-align:center; border-radius:8px;">
+            <div style="width:80px;height:80px;background:#e94560;border-radius:50%;margin:0 auto 12px;"></div>
+            <div style="color:white;font-size:20px;font-weight:bold;">Your Name</div>
+            <div style="color:#a0a0b0;font-size:14px;margin:4px 0;">Full-Stack Developer / Tech Blogger</div>
+            <div style="color:#a0a0b0;font-size:12px;">📍 Beijing · 🎓 CS Graduate · 💼 3 yrs exp</div>
+            <div style="margin-top:12px;display:flex;justify-content:center;gap:12px;">
+              <button class="mock-button" style="font-size:11px;">GitHub</button>
+              <button class="mock-button" style="font-size:11px;">Resume</button>
+            </div>
+          </div>
+          <div style="display:flex;margin-top:12px;gap:12px;">
+            <div style="flex:1">
+              <div class="mock-nav" style="margin-bottom:8px;">📝 最新文章</div>
+              <div style="background:#f0f0f0;padding:10px;border-radius:6px;margin-bottom:6px;font-size:12px;">《深入理解 React Hooks》<br/><span style="color:#999;">2024-01-15 · 阅读 2.3k</span></div>
+              <div style="background:#f0f0f0;padding:10px;border-radius:6px;margin-bottom:6px;font-size:12px;">《TypeScript 高级类型技巧》<br/><span style="color:#999;">2024-01-10 · 阅读 1.8k</span></div>
+              <div style="background:#f0f0f0;padding:10px;border-radius:6px;font-size:12px;">《从零搭建 Node.js 项目》<br/><span style="color:#999;">2024-01-05 · 阅读 3.1k</span></div>
+            </div>
+            <div style="width:200px;">
+              <div class="mock-nav" style="margin-bottom:8px;">🏷 标签</div>
+              <div style="display:flex;flex-wrap:wrap;gap:4px;">
+                <span style="background:#e8f0fe;padding:2px 8px;border-radius:10px;font-size:10px;">React</span>
+                <span style="background:#e8f0fe;padding:2px 8px;border-radius:10px;font-size:10px;">TypeScript</span>
+                <span style="background:#e8f0fe;padding:2px 8px;border-radius:10px;font-size:10px;">Node.js</span>
+                <span style="background:#e8f0fe;padding:2px 8px;border-radius:10px;font-size:10px;">Python</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>方案 A：个人名片式</h3>
+      <p>顶部大卡片展示个人信息，下方文章列表 + 标签侧栏。适合突出个人品牌，类似技术博主主页。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">方案 B：文章列表式</div>
+        <div class="mockup-body">
+          <div class="mock-nav" style="display:flex;justify-content:space-between;align-items:center;padding:16px;">
+            <span style="font-weight:bold;">🏠 StepSphere</span>
+            <span>文章 · 分类 · 关于</span>
+          </div>
+          <div style="background:linear-gradient(135deg,#667eea,#764ba2);padding:24px;color:white;border-radius:8px;margin-bottom:16px;">
+            <div style="font-size:18px;font-weight:bold;">Hi, I'm [Name] 👋</div>
+            <div style="font-size:13px;margin-top:4px;opacity:0.9;">分享编程学习路上的思考与实践</div>
+          </div>
+          <div style="font-size:14px;font-weight:bold;margin-bottom:8px;">📚 全部文章</div>
+          <div class="placeholder" style="margin-bottom:8px;">《Web 性能优化实战指南》<br/><span style="color:#999;font-size:12px;">2024-01-15 · #性能优化</span></div>
+          <div class="placeholder" style="margin-bottom:8px;">《大学生如何高效学编程》<br/><span style="color:#999;font-size:12px;">2024-01-10 · #学习路线</span></div>
+          <div class="placeholder" style="margin-bottom:8px;">《我的实习面试复盘》<br/><span style="color:#999;font-size:12px;">2024-01-05 · #面试经验</span></div>
+          <div class="placeholder" style="margin-bottom:8px;">《Git 协作最佳实践》<br/><span style="color:#999;font-size:12px;">2024-01-01 · #工具</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>方案 B：文章列表式</h3>
+      <p>顶部简洁介绍横幅，主体为卡片式文章列表。类似 Medium/掘金的简约风格，聚焦内容本身。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">方案 C：双栏知识库式</div>
+        <div class="mockup-body">
+          <div style="display:flex;gap:16px;">
+            <div style="width:180px;">
+              <div style="font-weight:bold;margin-bottom:8px;">📖 知识库</div>
+              <div class="mock-sidebar">
+                <div style="padding:4px 0;">🚀 快速入门</div>
+                <div style="padding:4px 0;color:#e94560;">▶ 前端开发</div>
+                <div style="padding:4px 0;margin-left:12px;">React 系列</div>
+                <div style="padding:4px 0;margin-left:12px;">Vue 系列</div>
+                <div style="padding:4px 0;">▶ 后端开发</div>
+                <div style="padding:4px 0;">▶ 计算机基础</div>
+                <div style="padding:4px 0;">▶ 面试指南</div>
+              </div>
+            </div>
+            <div style="flex:1;">
+              <div style="font-size:14px;font-weight:bold;margin-bottom:8px;">🔥 推荐阅读</div>
+              <div class="placeholder" style="margin-bottom:8px;font-size:12px;">🏆 《2024 前端学习路线》<br/><span style="color:#e94560;">置顶 · 精华</span></div>
+              <div class="placeholder" style="margin-bottom:8px;font-size:12px;">⭐ 《React 18 新特性详解》<br/><span style="color:#999;">2024-01-12</span></div>
+              <div class="placeholder" style="margin-bottom:8px;font-size:12px;">🔥 《TypeScript 泛型深入》<br/><span style="color:#999;">2024-01-08</span></div>
+              <div class="placeholder" style="font-size:12px;">📌 《大学生春招备战指南》<br/><span style="color:#999;">2024-01-03</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>方案 C：双栏知识库式</h3>
+      <p>左侧结构化知识库导航，右侧推荐内容 + 文章列表。类似 JavaGuide 的文档站风格，适合构建体系化教程。</p>
+    </div>
+  </div>
+</div>
