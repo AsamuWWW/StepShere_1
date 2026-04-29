@@ -1,8 +1,13 @@
+import { AuthProvider } from '@/contexts/AuthContext'
+
 function App() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-gray-100">
-      <h1 className="text-4xl font-bold text-gray-800">StepSphere</h1>
-    </div>
+    <AuthProvider>
+      <div className="min-h-screen bg-background">
+        <h1 className="text-3xl font-bold p-8">StepSphere</h1>
+        <p className="px-8 text-muted-foreground">Blog platform coming soon...</p>
+      </div>
+    </AuthProvider>
   )
 }
 
