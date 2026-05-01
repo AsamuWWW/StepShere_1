@@ -24,14 +24,14 @@ interface ArticleCardProps {
 
 export default function ArticleCard({ article }: ArticleCardProps) {
   return (
-    <Card className="group hover:shadow-lg transition-all duration-300 overflow-hidden">
+    <Card className="group hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden border-muted/60 hover:border-primary/20">
       {article.cover_image && (
         <Link to={`/article/${article.slug}`}>
           <div className="aspect-video overflow-hidden">
             <img
               src={article.cover_image}
               alt={article.title}
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
             />
           </div>
         </Link>
